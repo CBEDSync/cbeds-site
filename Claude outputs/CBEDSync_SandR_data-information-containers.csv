@@ -1,0 +1,69 @@
+﻿Code / Name,Year,Full title,Container technology,Link
+CEN/TR 17439:2020,2020,Guidance on how to implement EN ISO 19650-1 and -2 in Europe,Common Data Environments (CDE),https://standards.iteh.ai/catalog/standards/cen/472dfc81-5589-413a-b646-4132e376ca07/cen-tr-17439-2020?srsltid=AfmBOooItI9omSBqXwmdQDZlm8GCJJLiUf1ql0gLfBcTu8QYMQI583EE
+CEN/TR 17654:2021,2021,Guideline for the implementation of Exchange Information Requirements (EIR) and BIM Execution Plans (BEP) on European level based on EN ISO 19650-1 and -2,Common Data Environments (CDE),https://standards.iteh.ai/catalog/standards/cen/6a7abde2-dcb2-42ec-9bbd-2c1977b3d8ae/cen-tr-17654-2021?srsltid=AfmBOopzytWL7pGV8evUQ9Px_zeSEuFC0D3QqlRyt04DVzBs6yqIa4KT
+CEN/TR 17741:2021,2021,Guidance for understanding and utilize EN/ISO 29481-1 Building information models — Information delivery manual — Part 1: Methodology and format,Common Data Environments (CDE),https://standards.iteh.ai/catalog/standards/cen/d13cd016-28c1-4314-a326-13d4f0e979a6/cen-tr-17741-2021?srsltid=AfmBOorkV2rxvp7hXEIp988pJNsk3XC8nYM_ZcmnBIOLAcp0AK9EcGLV
+CEN/TR 17920:2023,2023,BIM in infrastructure — Standardization need and recommendations,Common Data Environments (CDE),https://standards.iteh.ai/catalog/standards/cen/1377c01c-dbbc-40cd-aaa4-3c6556e76aea/cen-tr-17920-2023?srsltid=AfmBOoqmHkBM-ttgSNwZ6NB193wJJTyjVlzeq6O8uqpepXSMT9EgS9W5
+CEN/TR 18093:2024,2024,"Framework and Implementation of Common Data Environment solutions and workflow, in accordance with EN ISO 19650",Common Data Environments (CDE),https://standards.iteh.ai/catalog/standards/cen/f3a745fd-c577-4ffe-b67b-7c4bf10c7ba5/cen-tr-18093-2024?srsltid=AfmBOoo_6LLZBNbancY2lu9DxacF6jXZ4d1SBlXFe8GtkZy3gzNaaoXB
+Ecodesign for Sustainable Products Regulation (ESPR),2023,,Digital Product Passport (DPP),https://environment.ec.europa.eu/strategy/circular-economy/ecodesign-sustainable-products-regulation_en
+EN 17549-2:2023,2023,Building information modelling — Information structure based on EN ISO 16739-1 to exchange data templates and data sheets for construction objects — Part 2: Configurable construction objects and requirements,Product Data Templates,https://standards.iteh.ai/catalog/standards/cen/d1d7f084-fe17-4e3e-bc06-b17a936ae485/en-17549-2-2023?srsltid=AfmBOooypJeCZzmN_eYqebgwcva9vO4ftkdaL264wxPmxIQmZvdANqZG
+EN 18216 - DPP - Data Exchange Protocols,2026,,Digital Product Passport (DPP),
+EN 18219 - DPP - Unique Identifiers,2026,,Digital Product Passport (DPP),
+EN 18220 - DPP - Data Carriers,2026,,Digital Product Passport (DPP),
+"EN 18221 - DPP - Data storage, archiving, and data persistence",2026,,Digital Product Passport (DPP),
+EN 18222 - DPP - API for the product passport lifecycle management and searchability,2026,,Digital Product Passport (DPP),
+EN 18223 - DPP - System Interoperability,2026,,Digital Product Passport (DPP),
+"EN 18239 - DPP - Access rights management, information system security, and business confidentiality",2026,,Digital Product Passport (DPP),https://standardsdevelopment.bsigroup.com/projects/2025-02126
+"EN 18246 - DPP - Data authentication, reliability and integrity",2026,,Digital Product Passport (DPP),
+ETIM,,,Product Data Templates,https://www.etim-international.com/
+ISO 12911:2023,2023,"Organization and digitization of information about buildings and civil engineering works, including building information modelling (BIM) — Framework for specification of BIM implementation",Common Data Environments (CDE),https://www.iso.org/standard/79692.html
+ISO 16354:2013,2013,Guidelines for knowledge libraries and object libraries,Product Data Templates,https://www.iso.org/standard/56434.html
+ISO 16757-1:2015,2015,"Data structures for electronic product catalogues for building services — Part 1: Concepts, architecture and model",Common Data Environments (CDE) + Product Data Templates,https://www.iso.org/standard/57613.html
+ISO 16757-2:2016,2016,Data structures for electronic product catalogues for building services — Part 2: Geometry,Common Data Environments (CDE) + Product Data Templates,https://www.iso.org/standard/62080.html
+ISO 16757-4:2025,2025,Data structures for electronic product catalogues for building services — Part 4: Data dictionary structures for product catalogues,Common Data Environments (CDE) + Product Data Templates,https://www.iso.org/standard/85070.html
+ISO 16757-5:2025,2025,Data structures for electronic product catalogues for building services — Part 5: Product catalogue exchange format,Common Data Environments (CDE) + Product Data Templates,https://www.iso.org/standard/85071.html
+ISO 18136-1:2025,2025,Automation systems and integration — Nuclear digital ecosystem — Part 1: Overview and framework,Data spaces,https://www.iso.org/standard/85184.html?browse=tc
+ISO 19650-1:2018,2018,"Organization and digitization of information about buildings and civil engineering works, including building information modelling (BIM) — Information management using building information modelling — Part 1: Concepts and principles",Common Data Environments (CDE),https://www.iso.org/standard/68078.html
+ISO 19650-2:2018,2018,"Organization and digitization of information about buildings and civil engineering works, including building information modelling (BIM) — Information management using building information modelling — Part 2: Delivery phase of the assets",Common Data Environments (CDE),https://www.iso.org/standard/68080.html
+ISO 19650-3:2020,2020,,Common Data Environments (CDE),https://www.iso.org/standard/75109.html
+ISO 19650-4:2022,2022,"Organization and digitization of information about buildings and civil engineering works, including building information modelling (BIM) — Information management using building information modelling — Part 4: Information exchange",Common Data Environments (CDE),https://www.iso.org/standard/78246.html
+ISO 19650-5:2020,2020,,Common Data Environments (CDE),https://www.iso.org/standard/74206.html
+ISO 19650-6:2025,2025,"Organization and digitization of information about buildings and civil engineering works, including building information modelling (BIM) — Information management using building information modelling — Part 6: Health and safety information",Common Data Environments (CDE),https://www.iso.org/standard/82705.html
+ISO 21597-1:2020,2020,Information container for linked document delivery — Exchange specification — Part 1: Container,Common Data Environments (CDE),https://www.iso.org/standard/74389.html
+ISO 21597-2:2020,2020,Information container for linked document delivery — Exchange specification — Part 2: Link types,Common Data Environments (CDE),https://www.iso.org/standard/74390.html
+ISO 22014:2024,2024,"Library objects for architecture, engineering, construction and use",Common Data Environments (CDE) + Product Data Templates,https://www.iso.org/standard/84473.html
+ISO 22057:2022,2022,Sustainability in buildings and civil engineering works — Data templates for the use of environmental product declarations (EPDs) for construction products in building information modelling (BIM),Product Data Templates,https://www.iso.org/standard/72463.html
+ISO 22263:2008,2008,Organization of information about construction works — Framework for management of project information,Common Data Environments (CDE),https://www.iso.org/standard/40835.html
+ISO 23247-5:2026,2026,Automation systems and integration — Digital twin framework for manufacturing — Part 5: Digital thread for digital twin,Data spaces,https://www.iso.org/standard/87425.html?browse=tc
+ISO 23247-6:2026,2026,Automation systems and integration — Digital twin framework for manufacturing — Part 6: Digital twin composition,Data spaces,https://www.iso.org/standard/87426.html?browse=tc
+ISO 23386:2020,2020,"Building information modelling and other digital processes used in construction — Methodology to describe, author and maintain properties in interconnected data dictionaries",Product Data Templates,https://www.iso.org/standard/75401.html
+ISO 23387:2025,2025,Building information modelling (BIM) — Data templates for objects used in the life cycle of assets,Product Data Templates,https://www.iso.org/standard/85391.html
+ISO 29481-1:2025,2025,Building information models — Information delivery manual — Part 1: Methodology and format,Common Data Environments (CDE),https://www.iso.org/standard/88515.html
+ISO 29481-2:2025,2025,Building information models — Information delivery manual — Part 2: Interaction framework,Common Data Environments (CDE),https://www.iso.org/standard/88516.html
+ISO 29481-3:2022,2022,Building information models — Information delivery manual — Part 3: Data schema,Common Data Environments (CDE),https://www.iso.org/standard/81261.html
+ISO 7817-1:2024,2024,Building information modelling — Level of information need — Part 1: Concepts and principles,Common Data Environments (CDE),https://www.iso.org/standard/82914.html
+ISO/IEC 19944-1:2020,2020,"Cloud computing and distributed platforms — Data flow, data categories and data use — Part 1: Fundamentals",Data spaces,https://www.iso.org/standard/79573.html
+ISO/IEC 19944-2:2022,2022,"Cloud computing and distributed platforms — Data flow, data categories and data use — Part 2: Guidance on application and extensibility",Data spaces,https://www.iso.org/standard/79574.html
+ISO/IEC 23751:2022,2022,Information technology — Cloud computing and distributed platforms — Data sharing agreement (DSA) framework,Data spaces,https://www.iso.org/standard/76834.html
+ISO/IEC 5207:2024,2024,Information technology — Data usage — Terminology and use cases,Data spaces,https://www.iso.org/standard/80998.html
+ISO/IEC 5212:2024,2024,Information technology — Data usage — Guidance for data usage,Data spaces,https://www.iso.org/standard/80999.html
+ISO/IEC CD 10267,,Information technology — Data usage — Methods to quantify the amount of personal information in a dataset,Data spaces,https://www.iso.org/standard/89607.html
+PAS 1958:2026,2026,,Data spaces,https://www.bsigroup.com/siteassets/pdf/en/insights-and-media/insights/brochures/uk-ks-cross-strgc-ict-dt-nsp-mp-pas1958launch-0026-report.pdf
+prEN 17473,,Building information modelling (BIM) — Data templates for construction objects used in the life cycle of any built asset — Data templates based on harmonised technical specifications under the Construction Products Regulation (CPR),Product Data Templates,https://standards.iteh.ai/catalog/standards/cen/60df88b5-be32-4dae-b344-6ca1b9866c81/pren-17473?srsltid=AfmBOoootfa9vyQaUd1Kp_7kn0nnol5DdkFrbtB60-MPkn0bMxrpNcdr
+prEN 17549-1,,Building information modelling — Information structure based on EN ISO 16739-1 to exchange data templates and data sheets for construction objects — Part 1: Data templates and configured construction objects,Product Data Templates,https://standards.iteh.ai/catalog/standards/cen/31ded9be-0788-4780-bf03-21992da6979a/pren-17549-1?srsltid=AfmBOoqVLTatm1vMNu6NCpkMTlQE7087mn8VmuvMBIE8tIop_SDCtSka
+STLB-Bau,2014,,Common Data Environments (CDE),https://www.gaeb.de/en/products/stlb-bau/#t4A01TSD18H6fWM1557385343547
+Uniclass Ac Activities,,,Common Data Environments (CDE),https://uniclass.thenbs.com/taxon/ac
+Uniclass Co Complexes,,,Common Data Environments (CDE),https://uniclass.thenbs.com/taxon/co
+Uniclass EF Elements/functions,,,Common Data Environments (CDE),https://uniclass.thenbs.com/taxon/ef
+Uniclass En Entities,,,Common Data Environments (CDE),https://uniclass.thenbs.com/taxon/en
+Uniclass FI Form of information,,,Common Data Environments (CDE),https://uniclass.thenbs.com/taxon/fi
+Uniclass Ma Materials,,,Common Data Environments (CDE) + Material Passport (MP),https://uniclass.thenbs.com/taxon/ma
+Uniclass PC Properties and characteristics,,,Common Data Environments (CDE) + Product Data Templates,https://uniclass.thenbs.com/taxon/pc
+Uniclass PM Project management,,,Common Data Environments (CDE),https://uniclass.thenbs.com/taxon/pm
+Uniclass Pr Products,,,Common Data Environments (CDE) + Digital Product Passport (DPP),https://uniclass.thenbs.com/taxon/pr
+Uniclass RK Risk,,,Common Data Environments (CDE),https://uniclass.thenbs.com/taxon/rk
+Uniclass Ro Roles,,,Common Data Environments (CDE),https://uniclass.thenbs.com/taxon/ro
+Uniclass SL Spaces/locations,,,Common Data Environments (CDE),https://uniclass.thenbs.com/taxon/sl
+Uniclass Ss Systems,,,Common Data Environments (CDE),https://uniclass.thenbs.com/taxon/ss
+Uniclass TE Tools and equipment,,,Common Data Environments (CDE),https://uniclass.thenbs.com/taxon/te
+Uniclass Zz CAD,,,Common Data Environments (CDE),https://uniclass.thenbs.com/taxon/zz
+Unified Construction Classification (Uniclass),,,Common Data Environments (CDE),https://www.thenbs.com/our-tools/uniclass

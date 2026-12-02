@@ -42,7 +42,7 @@ SOURCE_HEAD = "Source"
 # "Show/Hide" takes a row off the site without deleting it. Blank or "Show" publishes
 # it as before; "Hide" leaves the row in the workbook but out of cbedsync-data.js.
 # Found by heading too, so it can sit in any column and be moved later.
-SHOW_HEADS = ("Show/Hide", "Show", "Visible")
+SHOW_HEADS = ("Visible", "Show/Hide", "Show")  # a "visible" column (e.g. on Agent) wins; sheets without one fall back to Show/Hide
 HIDE_VALUES = {"hide", "hidden", "no", "n", "false", "0", "off"}
 SHOW_VALUES = {"", "show", "shown", "visible", "yes", "y", "true", "1", "on"}
 
